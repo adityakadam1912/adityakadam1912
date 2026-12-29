@@ -1,5 +1,5 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275">
   <defs>
     <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
@@ -13,35 +13,18 @@
       <stop offset="100%" stop-color="#168579" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="rounded">
-      <rect width="1000" height="360" rx="12"/>
+      <rect width="1000" height="275" rx="12"/>
     </clipPath>
   </defs>
   <g clip-path="url(#rounded)">
-    <rect width="1000" height="360" fill="#10131E"/>
+    <rect width="1000" height="275" fill="#10131E"/>
     <ellipse cx="920" cy="20" rx="550" ry="340" fill="url(#indigo)"/>
     <ellipse cx="40" cy="340" rx="520" ry="350" fill="url(#teal)"/>
-    <rect width="1000" height="360" fill="url(#mesh)"/>
+    <rect width="1000" height="275" fill="url(#mesh)"/>
     <circle cx="500" cy="48" r="4" fill="#C7D2FE"/>
     <text x="500" y="125" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#F1F5F9" text-anchor="middle">Aditya Kadam</text>
     <text x="500" y="170" font-family="Arial,sans-serif" font-size="23" fill="#C7D2FE" text-anchor="middle">AI Enthusiast | Aspiring Entrepreneur</text>
     <text x="500" y="227" font-family="Arial,sans-serif" font-size="13" letter-spacing="4" fill="#AEB3C1" text-anchor="middle">CURIOSITY · INNOVATION · IMPACT</text>
     <path d="M400 250H600" stroke="#C7D2FE" stroke-opacity=".35"/>
-    <a href="https://www.linkedin.com/in/aditya-kadam-a01762351" aria-label="LinkedIn">
-      <rect x="332" y="278" width="160" height="46" rx="9" fill="#10131E" stroke="#A5B4FC" stroke-opacity=".5" stroke-width="1"/>
-      <svg x="352" y="289" width="24" height="24" viewBox="0 0 128 128"><path fill="#0076b2" d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3z" />
-          <path fill="#fff" d="M21.06 48.73h18.11V107H21.06zm9.06-29a10.5 10.5 0 11-10.5 10.49 10.5 10.5 0 0110.5-10.49M50.53 48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75v32H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53z" />
-        </svg>
-      <text x="388" y="307" font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#F1F5F9">LinkedIn</text>
-    </a>
-    <a href="mailto:adityakadamm1912@gmail.com" aria-label="Gmail">
-      <rect x="508" y="278" width="160" height="46" rx="9" fill="#10131E" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="1"/>
-      <svg x="528" y="289" width="24" height="24" viewBox="0 0 256 256"><path d="M41.6364 203.028H73.4545V125.755L28 91.6646V189.392C28 196.937 34.1136 203.028 41.6364 203.028Z" fill="#4285F4" />
-          <path d="M182.545 203.028H214.364C221.909 203.028 228 196.915 228 189.392V91.6646L182.545 125.755" fill="#34A853" />
-          <path d="M182.545 66.6643V125.755L228 91.6643V73.4825C228 56.6189 208.75 47.0052 195.273 57.1189" fill="#FBBC04" />
-          <path d="M73.4545 125.755V66.6646L128 107.574L182.545 66.6646V125.755L128 166.665" fill="#EA4335" />
-          <path d="M28 73.4825V91.6643L73.4545 125.755V66.6643L60.7273 57.1189C47.2273 47.0052 28 56.6189 28 73.4825Z" fill="#C5221F" />
-        </svg>
-      <text x="564" y="307" font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#F1F5F9">Gmail</text>
-    </a>
   </g>
 </svg>

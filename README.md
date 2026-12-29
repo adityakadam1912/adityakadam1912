@@ -3,6 +3,9 @@
 
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Aditya Kadam &#8212; AI Enthusiast | Aspiring Entrepreneur. Curiosity, Innovation, Impact."/>
+  <br/>
+  <a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="./assets/linkedin.svg" width="160" height="46" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:adityakadamm1912@gmail.com"><img src="./assets/gmail.svg" width="160" height="46" alt="Gmail"/></a>
 </div>
 
 <!-- ================= ABOUT ME ================= -->
