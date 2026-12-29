@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90">
+  <defs>
+    <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/></pattern>
+    <radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="teal"><stop stop-color="#168579" stop-opacity=".43"/><stop offset="1" stop-color="#168579" stop-opacity="0"/></radialGradient>
+    <clipPath id="rounded"><rect width="1000" height="90" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1000" height="90" fill="#10131E"/>
+    <ellipse cx="920" cy="0" rx="550" ry="180" fill="url(#indigo)"/>
+    <ellipse cx="40" cy="90" rx="520" ry="180" fill="url(#teal)"/>
+    <rect width="1000" height="90" fill="url(#mesh)"/>
+    <text x="500" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#F1F5F9">Languages &amp; Web Technologies</text>
+  </g>
+</svg>

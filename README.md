@@ -12,7 +12,7 @@
 <br/>
 
 
-<a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="https://img.shields.io/badge/LinkedIn-10131E?style=for-the-badge&logo=linkedin&logoColor=A5B4FC" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
 &nbsp;
 <a href="mailto:adityakadamm1912@gmail.com"><img src="https://img.shields.io/badge/Gmail-10131E?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Gmail"/></a>
 
@@ -32,11 +32,13 @@
 
 <!-- ================= TECH STACK ================= -->
 
-## Tech Stack
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack"/>
+</div>
 
 <div align="center">
 
-<h3>Languages &amp; Web Technologies</h3>
+<img src="./assets/tech-languages.svg" width="100%" alt="Languages &amp; Web Technologies"/>
 
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="58" alt="Python" title="Python"/></a>
 &nbsp;
@@ -54,7 +56,7 @@
 
 <br/><br/>
 
-<h3>Databases &amp; Query Languages</h3>
+<img src="./assets/tech-databases.svg" width="100%" alt="Databases &amp; Query Languages"/>
 
 <a href="https://www.w3schools.com/sql/"><img src="./assets/icons/sql.svg" width="58" alt="SQL" title="SQL"/></a>
 &nbsp;
@@ -70,7 +72,7 @@
 
 <br/><br/>
 
-<h3>Libraries, Frameworks &amp; Tools</h3>
+<img src="./assets/tech-tools.svg" width="100%" alt="Libraries, Frameworks &amp; Tools"/>
 
 <a href="https://numpy.org/"><img src="./assets/icons/numpy.svg" width="58" alt="NumPy" title="NumPy"/></a>
 &nbsp;
@@ -103,7 +105,7 @@
 🤝 Connect With Me
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aditya-kadam-a01762351?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Linkedin&logoColor=white"/></a> <a href="https://www.instagram.com/aditya_kadam1912?igsh=dGVna3R2c29taDdy"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white"/></a> <a href="mailto:adityakadamm1912@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aditya-kadam-a01762351?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Linkedin&logoColor=white"/></a> <a href="mailto:adityakadamm1912@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
 
 </div> <br/> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%"/> </div> <div align="center">
 
