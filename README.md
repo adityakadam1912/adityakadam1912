@@ -25,14 +25,18 @@
 
 
 
-📊 GitHub Stats
-<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=adityakadam1912&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakadam1912&layout=compact&theme=radical"/> <br/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityakadam1912&theme=radical" alt="GitHub Streak"/> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityakadam1912&theme=redical" width="100%"/> </div> <br/>
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<div align="center">
+  <img src="./assets/analytics.svg" width="100%" alt="GitHub Analytics: contributions, streaks, languages and activity over the last 30 days"/>
+</div>
+
+<br/>
+
 🚀 Featured Projects
 <div align="center"> <!-- Add your repo badges here, same format as below --> <a href="https://github.com/adityakadam1912/your-repo-name"> <img src="https://img.shields.io/badge/your--repo--name-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/> </a> <img src="https://img.shields.io/github/stars/adityakadam1912/your-repo-name?style=for-the-badge&color=6a11cb"/> </div> <br/>
 🐍 Contribution Snake
 <div align="center"> <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/> </div> <br/>
-📈 Contribution Graph
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityakadam1912&bg_color=0d1117&color=2575fc&line=6a11cb&point=ffffff&theme=react-dark" width="100%"/> </div> <br/>
 🤝 Connect With Me
 <div align="center">
 
