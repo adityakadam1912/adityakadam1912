@@ -2,25 +2,10 @@
 <!-- PROFILE HEADER -->
 
 <div align="center">
-
-<img src="./assets/header.svg" width="100%" alt="Aditya Kadam"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Turning+Ideas+into+Reality;Always+Learning.+Always+Building." alt="Typing animation"/>
-
-<br/>
-
-
-<a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
-&nbsp;
-<a href="mailto:adityakadamm1912@gmail.com"><img src="https://img.shields.io/badge/Gmail-10131E?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Gmail"/></a>
-
-
+  <img src="./assets/header.svg" width="100%" alt="Aditya Kadam &#8212; AI Enthusiast | Aspiring Entrepreneur. Curiosity, Innovation, Impact."/>
+  <br/>
+  <sub><a href="https://www.linkedin.com/in/aditya-kadam-a01762351">LinkedIn</a> &middot; <a href="mailto:adityakadamm1912@gmail.com">Gmail</a></sub>
 </div>
-
-<br/>
-
 
 <!-- ================= ABOUT ME ================= -->
 
