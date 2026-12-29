@@ -3,8 +3,6 @@
 
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Aditya Kadam &#8212; AI Enthusiast | Aspiring Entrepreneur. Curiosity, Innovation, Impact."/>
-  <br/>
-  <sub><a href="https://www.linkedin.com/in/aditya-kadam-a01762351">LinkedIn</a> &middot; <a href="mailto:adityakadamm1912@gmail.com">Gmail</a></sub>
 </div>
 
 <!-- ================= ABOUT ME ================= -->
@@ -19,12 +17,6 @@
 
 <div align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack: Python, C, JavaScript, HTML, CSS; SQL, MySQL, PostgreSQL, MongoDB; NumPy, Pandas, Streamlit, Linux"/>
-  <br/>
-  <sub>
-    <a href="https://www.python.org/">Python</a> &middot; <a href="https://en.cppreference.com/w/c">C</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a><br/>
-    <a href="https://www.w3schools.com/sql/">SQL</a> &middot; <a href="https://www.mysql.com/">MySQL</a> &middot; <a href="https://www.postgresql.org/">PostgreSQL</a> &middot; <a href="https://www.mongodb.com/">MongoDB</a><br/>
-    <a href="https://numpy.org/">NumPy</a> &middot; <a href="https://pandas.pydata.org/">Pandas</a> &middot; <a href="https://streamlit.io/">Streamlit</a> &middot; <a href="https://www.kernel.org/">Linux</a>
-  </sub>
 </div>
 
 <br/>

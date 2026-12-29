@@ -27,12 +27,25 @@
     <text x="500" y="227" font-family="Arial,sans-serif" font-size="13" letter-spacing="4" fill="#AEB3C1" text-anchor="middle">CURIOSITY · INNOVATION · IMPACT</text>
     <path d="M400 250H600" stroke="#C7D2FE" stroke-opacity=".35"/>
     <g font-family="Arial,sans-serif" font-size="11" font-weight="700">
-      <rect x="379" y="278" width="114" height="32" rx="6" fill="#10131E"/>
-      <path fill="#A5B4FC" d="M392 285h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zm2 6v8h2.5v-8H394zm1.25-3.8a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zm2.75 3.8v8h2.5v-4.5c0-1.2 1.8-1.4 1.8 0v4.5h2.5v-5.2c0-3.1-3.3-3.4-4.3-1.9V291H398z"/>
-      <text x="415" y="298" fill="#F1F5F9">LINKEDIN</text>
-      <rect x="507" y="278" width="114" height="32" rx="6" fill="#10131E"/>
-      <path d="M520 301v-14l8 6 8-6v14h-3v-9l-5 4-5-4v9z" fill="#5EEAD4"/>
-      <text x="544" y="298" fill="#F1F5F9">GMAIL</text>
+      <a href="https://www.linkedin.com/in/aditya-kadam-a01762351">
+        <rect x="379" y="278" width="114" height="32" rx="6" fill="#10131E"/>
+        <svg x="390" y="285" width="17" height="17" viewBox="0 0 128 128">
+          <path fill="#0076b2" d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3z"/>
+          <path fill="#fff" d="M21.06 48.73h18.11V107H21.06zm9.06-29a10.5 10.5 0 11-10.5 10.49 10.5 10.5 0 0110.5-10.49M50.53 48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75v32H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53z"/>
+        </svg>
+        <text x="415" y="298" fill="#F1F5F9">LINKEDIN</text>
+      </a>
+      <a href="mailto:adityakadamm1912@gmail.com">
+        <rect x="507" y="278" width="114" height="32" rx="6" fill="#10131E"/>
+        <svg x="519" y="285" width="18" height="18" viewBox="0 0 256 256">
+          <path d="M41.6364 203.028H73.4545V125.755L28 91.6646V189.392C28 196.937 34.1136 203.028 41.6364 203.028Z" fill="#4285F4"/>
+          <path d="M182.545 203.028H214.364C221.909 203.028 228 196.915 228 189.392V91.6646L182.545 125.755" fill="#34A853"/>
+          <path d="M182.545 66.6643V125.755L228 91.6643V73.4825C228 56.6189 208.75 47.0052 195.273 57.1189" fill="#FBBC04"/>
+          <path d="M73.4545 125.755V66.6646L128 107.574L182.545 66.6646V125.755L128 166.665" fill="#EA4335"/>
+          <path d="M28 73.4825V91.6643L73.4545 125.755V66.6643L60.7273 57.1189C47.2273 47.0052 28 56.6189 28 73.4825Z" fill="#C5221F"/>
+        </svg>
+        <text x="544" y="298" fill="#F1F5F9">GMAIL</text>
+      </a>
     </g>
   </g>
 </svg>
