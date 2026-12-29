@@ -33,59 +33,13 @@
 <!-- ================= TECH STACK ================= -->
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack"/>
-</div>
-
-<div align="center">
-
-<img src="./assets/tech-languages.svg" width="100%" alt="Languages &amp; Web Technologies"/>
-
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="58" alt="Python" title="Python"/></a>
-&nbsp;
-<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="58" alt="C" title="C Programming"/></a>
-&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="58" alt="JavaScript" title="JavaScript"/></a>
-&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="58" alt="HTML" title="HTML"/></a>
-&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="58" alt="CSS" title="CSS"/></a>
-
-<br/>
-
-<sub>Python · C · JavaScript · HTML · CSS</sub>
-
-<br/><br/>
-
-<img src="./assets/tech-databases.svg" width="100%" alt="Databases &amp; Query Languages"/>
-
-<a href="https://www.w3schools.com/sql/"><img src="./assets/icons/sql.svg" width="58" alt="SQL" title="SQL"/></a>
-&nbsp;
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="58" alt="MySQL" title="MySQL"/></a>
-&nbsp;
-<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="58" alt="PostgreSQL" title="PostgreSQL"/></a>
-&nbsp;
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="58" alt="MongoDB" title="MongoDB"/></a>
-
-<br/>
-
-<sub>SQL · MySQL · PostgreSQL · MongoDB</sub>
-
-<br/><br/>
-
-<img src="./assets/tech-tools.svg" width="100%" alt="Libraries, Frameworks &amp; Tools"/>
-
-<a href="https://numpy.org/"><img src="./assets/icons/numpy.svg" width="58" alt="NumPy" title="NumPy"/></a>
-&nbsp;
-<a href="https://pandas.pydata.org/"><img src="./assets/icons/pandas.svg" width="58" alt="Pandas" title="Pandas"/></a>
-&nbsp;
-<a href="https://streamlit.io/"><img src="./assets/icons/streamlit.svg" width="58" alt="Streamlit" title="Streamlit"/></a>
-&nbsp;
-<a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="58" alt="Linux" title="Linux"/></a>
-
-<br/>
-
-<sub>NumPy · Pandas · Streamlit · Linux</sub>
-
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack: Python, C, JavaScript, HTML, CSS; SQL, MySQL, PostgreSQL, MongoDB; NumPy, Pandas, Streamlit, Linux"/>
+  <br/>
+  <sub>
+    <a href="https://www.python.org/">Python</a> &middot; <a href="https://en.cppreference.com/w/c">C</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a><br/>
+    <a href="https://www.w3schools.com/sql/">SQL</a> &middot; <a href="https://www.mysql.com/">MySQL</a> &middot; <a href="https://www.postgresql.org/">PostgreSQL</a> &middot; <a href="https://www.mongodb.com/">MongoDB</a><br/>
+    <a href="https://numpy.org/">NumPy</a> &middot; <a href="https://pandas.pydata.org/">Pandas</a> &middot; <a href="https://streamlit.io/">Streamlit</a> &middot; <a href="https://www.kernel.org/">Linux</a>
+  </sub>
 </div>
 
 <br/>
