@@ -1,0 +1,67 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+
+  <defs>
+    <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+    </pattern>
+
+    <radialGradient id="indigo">
+      <stop offset="0%" stop-color="#5546B5" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#5546B5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="teal">
+      <stop offset="0%" stop-color="#168579" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#168579" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="rounded">
+      <rect width="1000" height="340" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)" font-family="Arial,sans-serif">
+
+    <rect width="1000" height="340" fill="#10131E"/>
+
+    <ellipse cx="950" cy="12" rx="537" ry="325" fill="url(#indigo)"/>
+    <ellipse cx="25" cy="340" rx="487" ry="300" fill="url(#teal)"/>
+
+    <rect width="1000" height="340" fill="url(#mesh)"/>
+
+    <text x="40" y="50" font-size="30" font-weight="700" fill="#F1F5F9">About Me</text>
+
+    <path d="M40 72H960" stroke="#C7D2FE" stroke-opacity=".2"/>
+
+    <g font-size="19" fill="#D8DFED">
+      <text x="40" y="107">AI &amp; Data Science undergraduate passionate about technology,</text>
+      <text x="40" y="135">innovation and building meaningful solutions to real-world problems.</text>
+    </g>
+
+    <g fill="#5EEAD4">
+      <circle cx="45" cy="171" r="4"/>
+      <circle cx="45" cy="204" r="4"/>
+      <circle cx="45" cy="237" r="4"/>
+      <circle cx="45" cy="270" r="4"/>
+      <circle cx="45" cy="303" r="4"/>
+    </g>
+
+    <g font-size="18" fill="#A5B4FC" font-weight="600">
+      <text x="63" y="177">Education</text>
+      <text x="63" y="210">Location</text>
+      <text x="63" y="243">Interests</text>
+      <text x="63" y="276">Ambition</text>
+      <text x="63" y="309">Collaboration</text>
+    </g>
+
+    <g font-size="18" fill="#E2E8F0">
+      <text x="206" y="177">B.Tech — Artificial Intelligence &amp; Data Science</text>
+      <text x="206" y="210">Pune, India</text>
+      <text x="206" y="243">AI, Data Science &amp; Software Development</text>
+      <text x="206" y="276">Technology, Innovation &amp; Entrepreneurship</text>
+      <text x="206" y="309">Open-source projects and hackathons</text>
+    </g>
+
+  </g>
+</svg>
