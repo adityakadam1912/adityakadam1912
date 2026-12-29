@@ -13,14 +13,14 @@
       <stop offset="100%" stop-color="#168579" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="rounded">
-      <rect width="1000" height="275" rx="12"/>
+      <rect width="1000" height="360" rx="12"/>
     </clipPath>
   </defs>
   <g clip-path="url(#rounded)">
-    <rect width="1000" height="275" fill="#10131E"/>
+    <rect width="1000" height="360" fill="#10131E"/>
     <ellipse cx="920" cy="20" rx="550" ry="340" fill="url(#indigo)"/>
     <ellipse cx="40" cy="340" rx="520" ry="350" fill="url(#teal)"/>
-    <rect width="1000" height="275" fill="url(#mesh)"/>
+    <rect width="1000" height="360" fill="url(#mesh)"/>
     <circle cx="500" cy="48" r="4" fill="#C7D2FE"/>
     <text x="500" y="125" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#F1F5F9" text-anchor="middle">Aditya Kadam</text>
     <text x="500" y="170" font-family="Arial,sans-serif" font-size="23" fill="#C7D2FE" text-anchor="middle">AI Enthusiast | Aspiring Entrepreneur</text>

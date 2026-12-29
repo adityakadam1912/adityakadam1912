@@ -1,12 +1,7 @@
 
 <!-- PROFILE HEADER -->
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/header.svg?v=35fb6bd09be82b39" width="100%" alt="Aditya Kadam &#8212; AI Enthusiast | Aspiring Entrepreneur. Curiosity, Innovation, Impact."/>
-  <br/>
-  <a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="./assets/linkedin.svg" width="160" height="46" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:adityakadamm1912@gmail.com"><img src="./assets/gmail.svg" width="160" height="46" alt="Gmail"/></a>
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/header.svg?v=2765ec7e044fd523" width="100%" align="top" alt="Aditya Kadam &#8212; AI Enthusiast | Aspiring Entrepreneur. Curiosity, Innovation, Impact."/><br/><a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="./assets/social-linkedin.svg" width="50%" align="top" alt="LinkedIn"/></a><a href="mailto:adityakadamm1912@gmail.com"><img src="./assets/social-gmail.svg" width="50%" align="top" alt="Gmail"/></a></div>
 
 <!-- ================= ABOUT ME ================= -->
 
