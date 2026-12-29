@@ -22,33 +22,76 @@
 <br/>
 
 
+<!-- ================= ABOUT ME ================= -->
 
-👨‍💻 About Me
+<div align="center">
+  <img src="./assets/about.svg" width="100%" alt="About Aditya Kadam"/>
+</div>
 
-```yaml
-name: Aditya Kadam
-role: AI Engineer
-location: Pune, India
-currently_learning: SQL, Python Libraries
-ask_me_about: C, Python, HTML, CSS, JavaScript
-```
-
-- 🌱 I'm currently learning **SQL & Python Libraries**
-- 👯 I'm looking to collaborate on **open-source projects**
-- 💬 Ask me about **C, Python, HTML, CSS, JavaScript**
-- 📫 How to reach me: [adityakadamm1912@gmail.com](mailto:adityakadamm1912@gmail.com)
-- ⚡ Fun fact: Exploring tech and creativity
 <br/>
-🛠️ Tech Stack
+
+<!-- ================= TECH STACK ================= -->
+
+## Tech Stack
+
 <div align="center">
 
-Languages
+<h3>Languages &amp; Web Technologies</h3>
 
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="58" alt="Python" title="Python"/></a>
+&nbsp;
+<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="58" alt="C" title="C Programming"/></a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="58" alt="JavaScript" title="JavaScript"/></a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="58" alt="HTML" title="HTML"/></a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="58" alt="CSS" title="CSS"/></a>
 
-Currently Learning
+<br/>
 
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Python_Libraries-3776AB?style=for-the-badge&logo=python&logoColor=white"/> </div> <br/>
+<sub>Python · C · JavaScript · HTML · CSS</sub>
+
+<br/><br/>
+
+<h3>Databases &amp; Query Languages</h3>
+
+<a href="https://www.w3schools.com/sql/"><img src="./assets/icons/sql.svg" width="58" alt="SQL" title="SQL"/></a>
+&nbsp;
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="58" alt="MySQL" title="MySQL"/></a>
+&nbsp;
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="58" alt="PostgreSQL" title="PostgreSQL"/></a>
+&nbsp;
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="58" alt="MongoDB" title="MongoDB"/></a>
+
+<br/>
+
+<sub>SQL · MySQL · PostgreSQL · MongoDB</sub>
+
+<br/><br/>
+
+<h3>Libraries, Frameworks &amp; Tools</h3>
+
+<a href="https://numpy.org/"><img src="./assets/icons/numpy.svg" width="58" alt="NumPy" title="NumPy"/></a>
+&nbsp;
+<a href="https://pandas.pydata.org/"><img src="./assets/icons/pandas.svg" width="58" alt="Pandas" title="Pandas"/></a>
+&nbsp;
+<a href="https://streamlit.io/"><img src="./assets/icons/streamlit.svg" width="58" alt="Streamlit" title="Streamlit"/></a>
+&nbsp;
+<a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="58" alt="Linux" title="Linux"/></a>
+
+<br/>
+
+<sub>NumPy · Pandas · Streamlit · Linux</sub>
+
+</div>
+
+<br/>
+
+<!-- ================= END TECH STACK ================= -->
+
+
+
 📊 GitHub Stats
 <div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=adityakadam1912&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakadam1912&layout=compact&theme=radical"/> <br/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityakadam1912&theme=radical" alt="GitHub Streak"/> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityakadam1912&theme=redical" width="100%"/> </div> <br/>
 🚀 Featured Projects
