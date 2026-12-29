@@ -11,13 +11,11 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/aditya-kadam-a01762351">
-<img src="https://img.shields.io/badge/LinkedIn-10131E?style=for-the-badge&logo=linkedin&logoColor=C7D2FE" alt="LinkedIn"/>
-</a>
 
-<a href="mailto:adityakadamm1912@gmail.com">
-<img src="https://img.shields.io/badge/Email-10131E?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Email"/>
-</a>
+<a href="https://www.linkedin.com/in/aditya-kadam-a01762351"><img src="https://img.shields.io/badge/LinkedIn-10131E?style=for-the-badge&logo=linkedin&logoColor=A5B4FC" alt="LinkedIn"/></a>
+&nbsp;
+<a href="mailto:adityakadamm1912@gmail.com"><img src="https://img.shields.io/badge/Gmail-10131E?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Gmail"/></a>
+
 
 </div>
 
@@ -25,7 +23,6 @@
 
 
 
-</div> <br/>
 👨‍💻 About Me
 
 ```yaml
