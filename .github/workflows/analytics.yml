@@ -30,7 +30,7 @@ jobs:
         run: python3 scripts/generate_analytics.py
       - name: Publish updated SVG
         run: |
-          git add assets/analytics.svg
+          git add assets/analytics.svg README.md
           if git diff --cached --quiet; then
             exit 0
           fi

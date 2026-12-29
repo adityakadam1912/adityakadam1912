@@ -2,10 +2,12 @@
 """Generate a GitHub profile analytics SVG from GitHub's GraphQL API."""
 import calendar
 import datetime as dt
+import hashlib
 import json
 import math
 import os
 from pathlib import Path
+import re
 import sys
 import tempfile
 import urllib.request
@@ -14,7 +16,9 @@ import xml.etree.ElementTree as ET
 
 LOGIN = 'adityakadam1912'
 OUTPUT = Path('assets/analytics.svg')
+README = Path('README.md')
 API = 'https://api.github.com/graphql'
+IMAGE_URL = 'https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/analytics.svg'
 
 
 def graphql(query, variables):
@@ -168,6 +172,14 @@ def main():
     days = fetch_data(today)
     svg = render(days, today)
     ET.fromstring(svg)
+    # GitHub and browsers can cache the same image URL across asset updates.
+    # Keep the URL tied to the exact SVG content so every new image has a new key.
+    revision = hashlib.sha256(svg.encode('utf-8')).hexdigest()[:16]
+    readme = README.read_text(encoding='utf-8')
+    pattern = r'(?<=src=")(?:\./assets/analytics\.svg|' + re.escape(IMAGE_URL) + r')(?:\?v=[0-9a-f]+)?(?=")'
+    updated_readme, count = re.subn(pattern, f'{IMAGE_URL}?v={revision}', readme)
+    if count != 1:
+        raise ValueError('README must reference the analytics SVG exactly once')
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     name = None
     try:
@@ -175,6 +187,11 @@ def main():
             name = f.name
             f.write(svg)
         os.replace(name, OUTPUT)
+        if updated_readme != readme:
+            with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=README.parent, delete=False, newline='\n') as f:
+                name = f.name
+                f.write(updated_readme)
+            os.replace(name, README)
     finally:
         if name and os.path.exists(name):
             os.unlink(name)

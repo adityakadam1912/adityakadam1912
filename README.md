@@ -28,7 +28,7 @@
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 <div align="center">
-  <img src="./assets/analytics.svg" width="100%" alt="GitHub Analytics: contributions, streaks and activity over the last 30 days"/>
+  <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/analytics.svg?v=450606eeb017a64e" width="100%" alt="GitHub Analytics: contributions, streaks and activity over the last 30 days"/>
 </div>
 
 <br/>
