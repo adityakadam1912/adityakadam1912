@@ -1,15 +1,38 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
-  <title id="title">GitHub Analytics</title>
-  <desc id="description">Analytics will appear after the first successful GitHub Actions run.</desc>
-  <defs>
-    <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".09"/></pattern>
-    <radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
-    <radialGradient id="teal"><stop stop-color="#168579" stop-opacity=".43"/><stop offset="1" stop-color="#168579" stop-opacity="0"/></radialGradient>
-    <clipPath id="round"><rect width="1000" height="300" rx="12"/></clipPath>
-  </defs>
-  <g clip-path="url(#round)" font-family="Arial,sans-serif" text-anchor="middle">
-    <rect width="1000" height="300" fill="#10131E"/><ellipse cx="920" cy="20" rx="550" ry="340" fill="url(#indigo)"/><ellipse cx="40" cy="290" rx="520" ry="300" fill="url(#teal)"/><rect width="1000" height="300" fill="url(#mesh)"/>
-    <text x="500" y="100" fill="#F1F5F9" font-size="30" font-weight="700">GitHub Analytics</text>
-    <text x="500" y="155" fill="#C7D2FE" font-size="19">Analytics will appear after the first successful update.</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+<title id="title">GitHub Analytics</title><desc id="desc">Public contributions and language usage, updated 2026-12-29 UTC.</desc>
+<defs><pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/></pattern>
+<radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
+<radialGradient id="teal"><stop stop-color="#168579" stop-opacity=".43"/><stop offset="1" stop-color="#168579" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#5EEAD4" stop-opacity=".20"/><stop offset="1" stop-color="#5546B5" stop-opacity=".02"/></linearGradient>
+<clipPath id="round"><rect width="1000" height="650" rx="12"/></clipPath><clipPath id="bar"><rect x="60" y="263" width="880" height="18" rx="9"/></clipPath></defs>
+<g clip-path="url(#round)" font-family="Arial,sans-serif"><rect width="1000" height="650" fill="#10131E"/><ellipse cx="920" cy="20" rx="550" ry="700" fill="url(#indigo)"/><ellipse cx="40" cy="640" rx="520" ry="650" fill="url(#teal)"/><rect width="1000" height="650" fill="url(#mesh)"/>
+<text x="500" y="53" text-anchor="middle" fill="#F1F5F9" font-size="30" font-weight="700">GitHub Analytics</text>
+<rect x="60" y="79" width="284" height="100" rx="10" fill="#10131E" fill-opacity=".72" stroke="#C7D2FE" stroke-opacity=".14"/><text x="202" y="122" text-anchor="middle" fill="#5EEAD4" font-size="30" font-weight="700">144</text><text x="202" y="151" text-anchor="middle" fill="#D8DFED" font-size="16">Total Contributions</text>
+<rect x="358" y="79" width="284" height="100" rx="10" fill="#10131E" fill-opacity=".72" stroke="#C7D2FE" stroke-opacity=".14"/><text x="500" y="122" text-anchor="middle" fill="#A5B4FC" font-size="30" font-weight="700">1</text><text x="500" y="151" text-anchor="middle" fill="#D8DFED" font-size="16">Current Streak</text>
+<rect x="656" y="79" width="284" height="100" rx="10" fill="#10131E" fill-opacity=".72" stroke="#C7D2FE" stroke-opacity=".14"/><text x="798" y="122" text-anchor="middle" fill="#5EEAD4" font-size="30" font-weight="700">22</text><text x="798" y="151" text-anchor="middle" fill="#D8DFED" font-size="16">Longest Streak</text>
+<text x="500" y="199" text-anchor="middle" fill="#C7D2FE" font-size="12">Contributions since 2026 &#183; streaks in days</text>
+<text x="60" y="225" fill="#F1F5F9" font-size="21" font-weight="600">Language Distribution</text><text x="60" y="246" fill="#C7D2FE" font-size="13">Public, non-fork repositories · share of detected code bytes</text>
+<g clip-path="url(#bar)">
+<rect x="60.0000" y="263" width="391.2041" height="18" fill="#663399"/>
+<rect x="451.2041" y="263" width="259.4661" height="18" fill="#3572A5"/>
+<rect x="710.6702" y="263" width="200.8678" height="18" fill="#e34c26"/>
+<rect x="911.5380" y="263" width="28.4620" height="18" fill="#f1e05a"/>
+</g>
+<circle cx="65" cy="305" r="5" fill="#663399"/><text x="78" y="309" fill="#D8DFED" font-size="14">CSS 44.5%</text>
+<circle cx="360" cy="305" r="5" fill="#3572A5"/><text x="373" y="309" fill="#D8DFED" font-size="14">Python 29.5%</text>
+<circle cx="655" cy="305" r="5" fill="#e34c26"/><text x="668" y="309" fill="#D8DFED" font-size="14">HTML 22.8%</text>
+<circle cx="65" cy="330" r="5" fill="#f1e05a"/><text x="78" y="334" fill="#D8DFED" font-size="14">JavaScript 3.2%</text>
+<text x="60" y="385" fill="#F1F5F9" font-size="21" font-weight="600">Contribution Activity</text><text x="60" y="407" fill="#C7D2FE" font-size="13">Last 30 days · daily contributions (UTC)</text>
+<path d="M100 583.00H920" stroke="#C7D2FE" stroke-opacity=".14"/><text x="88" y="587.00" text-anchor="end" fill="#C7D2FE" font-size="12">0</text>
+<path d="M100 544.25H920" stroke="#C7D2FE" stroke-opacity=".14"/><text x="88" y="548.25" text-anchor="end" fill="#C7D2FE" font-size="12">3</text>
+<path d="M100 505.50H920" stroke="#C7D2FE" stroke-opacity=".14"/><text x="88" y="509.50" text-anchor="end" fill="#C7D2FE" font-size="12">6</text>
+<path d="M100 466.75H920" stroke="#C7D2FE" stroke-opacity=".14"/><text x="88" y="470.75" text-anchor="end" fill="#C7D2FE" font-size="12">9</text>
+<path d="M100 428.00H920" stroke="#C7D2FE" stroke-opacity=".14"/><text x="88" y="432.00" text-anchor="end" fill="#C7D2FE" font-size="12">12</text>
+<polygon points="100,583 100.00,583.00 128.28,583.00 156.55,583.00 184.83,583.00 213.10,583.00 241.38,583.00 269.66,570.08 297.93,583.00 326.21,583.00 354.48,583.00 382.76,583.00 411.03,583.00 439.31,583.00 467.59,583.00 495.86,583.00 524.14,505.50 552.41,492.58 580.69,531.33 608.97,583.00 637.24,544.25 665.52,544.25 693.79,583.00 722.07,583.00 750.34,583.00 778.62,570.08 806.90,583.00 835.17,557.17 863.45,570.08 891.72,583.00 920.00,440.92 920,583" fill="url(#area)"/><polyline points="100.00,583.00 128.28,583.00 156.55,583.00 184.83,583.00 213.10,583.00 241.38,583.00 269.66,570.08 297.93,583.00 326.21,583.00 354.48,583.00 382.76,583.00 411.03,583.00 439.31,583.00 467.59,583.00 495.86,583.00 524.14,505.50 552.41,492.58 580.69,531.33 608.97,583.00 637.24,544.25 665.52,544.25 693.79,583.00 722.07,583.00 750.34,583.00 778.62,570.08 806.90,583.00 835.17,557.17 863.45,570.08 891.72,583.00 920.00,440.92" fill="none" stroke="url(#line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100.00" y="608" text-anchor="middle" fill="#C7D2FE" font-size="12">Nov 30</text>
+<text x="297.93" y="608" text-anchor="middle" fill="#C7D2FE" font-size="12">Dec 7</text>
+<text x="495.86" y="608" text-anchor="middle" fill="#C7D2FE" font-size="12">Dec 14</text>
+<text x="693.79" y="608" text-anchor="middle" fill="#C7D2FE" font-size="12">Dec 21</text>
+<text x="920.00" y="608" text-anchor="middle" fill="#C7D2FE" font-size="12">Dec 29</text>
+<text x="940" y="635" text-anchor="end" fill="#C7D2FE" font-size="11">Updated 2026-12-29 UTC · streaks in days</text></g></svg>

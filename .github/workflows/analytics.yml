@@ -1,9 +1,14 @@
-﻿name: Update GitHub analytics
+name: Update GitHub analytics
 
 on:
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/analytics.yml
+      - scripts/generate_analytics.py
 
 permissions:
   contents: write

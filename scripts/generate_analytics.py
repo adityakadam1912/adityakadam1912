@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Generate a GitHub profile analytics SVG from GitHub's GraphQL API."""
 import calendar
 import datetime as dt
@@ -11,6 +11,7 @@ import re
 import sys
 import tempfile
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 
 LOGIN = 'adityakadam1912'
@@ -24,8 +25,16 @@ def graphql(query, variables):
         raise RuntimeError('GITHUB_TOKEN is required')
     request = urllib.request.Request(API, data=json.dumps({'query': query, 'variables': variables}).encode(),
         headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'profile-analytics'}, method='POST')
-    with urllib.request.urlopen(request, timeout=30) as response:
-        result = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            result = json.load(response)
+    except urllib.error.HTTPError as exc:
+        if exc.code in (401, 403, 429):
+            remaining = exc.headers.get('X-RateLimit-Remaining', 'unknown')
+            reset = exc.headers.get('X-RateLimit-Reset', 'unknown')
+            retry_after = exc.headers.get('Retry-After', 'unknown')
+            raise RuntimeError(f'GitHub authentication, permission, or rate-limit error (HTTP {exc.code}; remaining={remaining}, reset={reset}, retry-after={retry_after})') from exc
+        raise RuntimeError(f'GitHub API request failed (HTTP {exc.code})') from exc
     if result.get('errors') or not result.get('data'):
         raise RuntimeError('GitHub GraphQL returned errors: ' + str(result.get('errors', 'missing data')))
     return result['data']
@@ -38,7 +47,7 @@ def fetch_data(today):
     years = user['contributionsCollection']['contributionYears']
     if not isinstance(years, list):
         raise ValueError('Missing contribution years')
-    first_year = min(years + [today.year])
+    first_year = min(years + [today.year, (today - dt.timedelta(days=29)).year])
     days = {}
     for year in range(first_year, today.year + 1):
         last = today if year == today.year else dt.date(year, 12, 31)
@@ -59,13 +68,22 @@ def fetch_data(today):
     repos = []
     cursor = None
     while True:
-        query = '''query($login:String!,$after:String){user(login:$login){repositories(first:30,after:$after,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){pageInfo{hasNextPage endCursor} nodes{languages(first:100,orderBy:{field:SIZE,direction:DESC}){pageInfo{hasNextPage} edges{size node{name color}}}}}}}'''
+        query = '''query($login:String!,$after:String){user(login:$login){repositories(first:30,after:$after,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){pageInfo{hasNextPage endCursor} nodes{id languages(first:100,orderBy:{field:SIZE,direction:DESC}){pageInfo{hasNextPage endCursor} edges{size node{name color}}}}}}}'''
         connection = graphql(query, {'login': LOGIN, 'after': cursor})['user']['repositories']
         for repo in connection['nodes']:
             languages = repo['languages']
-            if languages['pageInfo']['hasNextPage']:
-                raise ValueError('A repository has more than 100 languages; refusing incomplete data')
-            repos.extend(languages['edges'])
+            while True:
+                repos.extend(languages['edges'])
+                language_page = languages['pageInfo']
+                if not language_page['hasNextPage']:
+                    break
+                language_cursor = language_page['endCursor']
+                if not language_cursor:
+                    raise ValueError('Invalid language pagination')
+                query = '''query($id:ID!,$after:String!){node(id:$id){... on Repository{languages(first:100,after:$after,orderBy:{field:SIZE,direction:DESC}){pageInfo{hasNextPage endCursor} edges{size node{name color}}}}}}'''
+                languages = graphql(query, {'id': repo['id'], 'after': language_cursor})['node']['languages']
+                if languages['pageInfo']['hasNextPage'] and languages['pageInfo']['endCursor'] == language_cursor:
+                    raise ValueError('Invalid language pagination')
         page = connection['pageInfo']
         if not page['hasNextPage']:
             break
@@ -132,6 +150,7 @@ def render(days, languages, today):
     for i, (label, value, color) in enumerate([('Total Contributions', total, '#5EEAD4'), ('Current Streak', current, '#A5B4FC'), ('Longest Streak', longest, '#5EEAD4')]):
         x = 60 + i * 298
         parts.append(f'<rect x="{x}" y="79" width="284" height="100" rx="10" fill="#10131E" fill-opacity=".72" stroke="#C7D2FE" stroke-opacity=".14"/><text x="{x+142}" y="122" text-anchor="middle" fill="{color}" font-size="30" font-weight="700">{value:,}</text><text x="{x+142}" y="151" text-anchor="middle" fill="#D8DFED" font-size="16">{label}</text>')
+    parts.append(f'<text x="500" y="199" text-anchor="middle" fill="#C7D2FE" font-size="12">Contributions since {min(days).year} &#183; streaks in days</text>')
     parts.append('<text x="60" y="225" fill="#F1F5F9" font-size="21" font-weight="600">Language Distribution</text><text x="60" y="246" fill="#C7D2FE" font-size="13">Public, non-fork repositories · share of detected code bytes</text>')
     if total_bytes:
         parts.append('<g clip-path="url(#bar)">')
@@ -148,7 +167,7 @@ def render(days, languages, today):
     else:
         parts.append('<text x="60" y="280" fill="#D8DFED" font-size="15">No detected language data in public repositories.</text>')
     parts.append('<text x="60" y="385" fill="#F1F5F9" font-size="21" font-weight="600">Contribution Activity</text><text x="60" y="407" fill="#C7D2FE" font-size="13">Last 30 days · daily contributions (UTC)</text>')
-    max_y = max(1, math.ceil(max(recent) / 4) * 4)
+    max_y = max(4, math.ceil(max(recent) / 4) * 4)
     left, top, width, height = 100, 428, 820, 155
     for i in range(5):
         y = top + height - i * height / 4
