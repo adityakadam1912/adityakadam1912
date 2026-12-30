@@ -88,6 +88,13 @@ def render(days, today):
 <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9B5C8"/><stop offset=".34" stop-color="#46546A"/><stop offset=".65" stop-color="#212B3D"/><stop offset="1" stop-color="#93A4BA"/></linearGradient>
 <linearGradient id="wing" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#8D9CB2"/><stop offset=".5" stop-color="#313D50"/><stop offset="1" stop-color="#111B2A"/></linearGradient>
 <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A5B4FC"/><stop offset=".4" stop-color="#36455C"/><stop offset="1" stop-color="#0A1420"/></linearGradient>
+<linearGradient id="fuselageTop" x1="0" y1="0" x2=".28" y2="1"><stop stop-color="#CBD5E1"/><stop offset=".16" stop-color="#8495AD"/><stop offset=".42" stop-color="#43516A"/><stop offset=".68" stop-color="#68768B"/><stop offset="1" stop-color="#253344"/></linearGradient>
+<linearGradient id="fuselageSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#77869B"/><stop offset=".2" stop-color="#36445A"/><stop offset=".72" stop-color="#172334"/><stop offset="1" stop-color="#0A1422"/></linearGradient>
+<linearGradient id="wingSurface" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#8FA0B9"/><stop offset=".3" stop-color="#596783"/><stop offset=".65" stop-color="#29374C"/><stop offset="1" stop-color="#182536"/></linearGradient>
+<linearGradient id="wingEdge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#62748B"/><stop offset="1" stop-color="#142031"/></linearGradient>
+<linearGradient id="canopy" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#D4E7EF"/><stop offset=".12" stop-color="#8096AD"/><stop offset=".32" stop-color="#34485E"/><stop offset=".6" stop-color="#0A1928"/><stop offset="1" stop-color="#27364A"/></linearGradient>
+<linearGradient id="nozzle" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#A0AFC0"/><stop offset=".32" stop-color="#435367"/><stop offset=".7" stop-color="#101A28"/><stop offset="1" stop-color="#64758A"/></linearGradient>
+<linearGradient id="thrust" x1="1" y1="0" x2="0" y2="0"><stop stop-color="#E4FFFA" stop-opacity=".95"/><stop offset=".24" stop-color="#5EEAD4" stop-opacity=".65"/><stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/></linearGradient>
 <linearGradient id="accent"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
 <clipPath id="rounded"><rect width="1000" height="385" rx="12"/></clipPath>
 </defs>
@@ -103,30 +110,58 @@ def render(days, today):
         fade_end=impact+0.20
         keys=';'.join([frac(0),frac(impact),frac(fade_end),frac(restore_start),frac(restore_end),frac(total)])
         out.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{COLORS[level]}"><title>{day.isoformat()}: {count} contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="{keys}" dur="{total:.2f}s" repeatCount="indefinite"/></rect>')
-        sx=jet_x(fired)+28; sy=162; tx=x+6; ty=y+6
+        sx=jet_x(fired)+34; sy=162; tx=x+6; ty=y+6
         shot_keys=';'.join(map(frac, (0, fired, fired+.03, impact-.04, impact, total)))
         motion_keys=';'.join(map(frac, (0, fired, impact, total)))
         impact_keys=';'.join(map(frac, (0, impact, impact+.06, impact+.40, total)))
         ring_keys=';'.join(map(frac, (0, impact, impact+.40, total)))
-        out.append(f'''<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="{shot_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><animateMotion path="M{sx:.2f},{sy} L{tx},{ty}" keyPoints="0;0;1;1" keyTimes="{motion_keys}" calcMode="linear" dur="{total:.2f}s" repeatCount="indefinite" rotate="auto"/><path d="M-17 0H-3" stroke="#5EEAD4" stroke-opacity=".55" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+        out.append(f'''<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="{shot_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><animateMotion path="M{sx:.2f},{sy} L{tx},{ty}" keyPoints="0;0;1;1" keyTimes="{motion_keys}" calcMode="linear" dur="{total:.2f}s" repeatCount="indefinite" rotate="auto"/><path d="M-16 0H-5" stroke="#5EEAD4" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round"/><path d="M-5 -1.7L2 -1.7L5 0L2 1.7L-5 1.7Z" fill="#9AAABD" stroke="#D9E8EE" stroke-width=".45"/><path d="M-5 -1L-8 0L-5 1Z" fill="#8FF9E9"/></g>
 <g transform="translate({tx} {ty})" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="{impact_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="{ring_keys}" dur="{total:.2f}s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>''')
     # The instantaneous reset is entirely outside the rounded clip boundary.
     out.append(f'''<g>
 <animateTransform attributeName="transform" type="translate" values="-85 154;1085 154" dur="{pass_duration:.2f}s" repeatCount="indefinite" calcMode="linear"/>
-<g transform="scale(.8)">
-<!-- Layered three-quarter stealth aircraft, nose pointing right. -->
-<path d="M-38 15L-60 27L-38 22L-18 19L4 20L-10 27L-4 29L25 18L43 12L48 8L42 6L21 7L-5 1L-18 -5L-31 -8L-28 0L-43 3L-50 -1L-57 0L-48 10Z" fill="#080F1C" opacity=".45" transform="translate(1 5)"/>
-<path d="M-15 6L-32 -11L-41 -12L-31 7L-52 15L-59 23L-33 19L-5 14Z" fill="url(#wing)" stroke="#75859B" stroke-opacity=".5" stroke-width=".8"/>
-<path d="M-9 12L-31 30L-18 30L16 18L27 13Z" fill="url(#wing)" stroke="#8798AF" stroke-opacity=".45" stroke-width=".8"/>
-<path d="M-42 8L-55 2L-61 3L-52 13L-60 20L-44 16L-27 15Z" fill="#364356" stroke="#718198" stroke-width=".7"/>
-<path d="M-43 9L-49 -4L-43 -3L-33 9Z" fill="#59677D" stroke="#9BA9BB" stroke-opacity=".45" stroke-width=".7"/>
-<path d="M-49 11L-54 8L-54 18L-46 16Z" fill="#5EEAD4" fill-opacity=".55"/><path d="M-57 12L-64 14L-57 16" fill="none" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="1.3"/>
-<path d="M-60 11L-78 10M-61 15L-84 15M-58 18L-73 20" stroke="#5EEAD4" stroke-opacity=".3" stroke-width="1" stroke-linecap="round"/>
-<path d="M-44 7L-9 3L21 4L43 8L50 11L43 14L19 18L-14 18L-44 16Z" fill="url(#metal)" stroke="#9EAFC2" stroke-opacity=".65" stroke-width=".8"/>
-<path d="M-8 6L10 4L22 6L29 9L16 11L-2 10Z" fill="url(#glass)" stroke="#B9C9DC" stroke-opacity=".65" stroke-width=".7"/>
-<path d="M4 5L11 10M-38 11L-6 10M24 14L42 11" fill="none" stroke="#C7D2FE" stroke-opacity=".5" stroke-width=".8"/>
-<path d="M-31 16L-15 17L-23 24L-31 26Z" fill="#252F44" stroke="#A5B4FC" stroke-opacity=".6" stroke-width=".7"/>
-<path d="M-17 3L-25 -6L-20 -6L-8 4Z" fill="#55627B" stroke="#A5B4FC" stroke-opacity=".5" stroke-width=".7"/>
+<g transform="scale(.98)">
+<!-- A fictional aircraft rendered with separate upper, lower and edge surfaces. -->
+<path d="M-52 17L-27 7L4 10L36 12L51 16L27 21L-7 23L-35 26L-56 24Z" fill="#07101B" opacity=".34" transform="translate(1 6)"/>
+<!-- Distant wing, with the visible trailing-edge thickness. -->
+<path d="M-18 7L-36 -15L-43 -17L-37 4L-52 11L-57 17L-35 15L-7 12Z" fill="url(#wingSurface)" stroke="#ACBAD0" stroke-opacity=".35" stroke-width=".55"/>
+<path d="M-57 17L-35 15L-7 12L-8 15L-35 19L-56 20Z" fill="#1A2737"/>
+<path d="M-38 -12L-32 5L-16 8M-53 15L-31 12L-20 10" fill="none" stroke="#C7D2FE" stroke-opacity=".25" stroke-width=".5"/>
+<!-- Paired outward-canted vertical stabilizers. -->
+<path d="M-35 7L-45 -13L-39 -14L-26 5Z" fill="url(#wingSurface)" stroke="#AABBD0" stroke-opacity=".55" stroke-width=".6"/>
+<path d="M-45 -13L-42 -13L-34 3L-35 7Z" fill="#B1BED0" fill-opacity=".42"/>
+<path d="M-20 8L-27 -10L-21 -11L-9 7Z" fill="url(#fuselageSide)" stroke="#9CAEC2" stroke-opacity=".45" stroke-width=".6"/>
+<path d="M-26 -8L-21 -9L-12 6" fill="none" stroke="#A5B4FC" stroke-opacity=".3" stroke-width=".55"/>
+<!-- Exhaust housings, metallic nozzle rings and restrained afterburner. -->
+<path d="M-44 7L-55 8L-58 17L-44 17Z" fill="url(#nozzle)" stroke="#8F9CAF" stroke-opacity=".55" stroke-width=".6"/>
+<path d="M-56 9L-59 9L-59 16L-56 17Z" fill="#111D2B" stroke="#8093A9" stroke-width=".55"/>
+<path d="M-57 10L-58 10L-58 15L-57 16Z" fill="#5EEAD4" opacity=".8"/>
+<path d="M-58 10L-76 12L-81 13L-76 14L-58 16Z" fill="url(#thrust)"><animate attributeName="opacity" values=".55;.85;.65;.9;.55" dur=".72s" repeatCount="indefinite"/></path>
+<path d="M-60 10L-75 9M-62 15L-81 16M-60 18L-72 20" stroke="#5EEAD4" stroke-opacity=".26" stroke-width=".7" stroke-linecap="round"/>
+<path d="M-53 8L-54 17M-50 8L-51 17" stroke="#C4D3DD" stroke-opacity=".28" stroke-width=".55"/>
+<!-- Main fuselage: lower side, nose chine, upper spine and intakes. -->
+<path d="M-47 10L-22 7L9 8L33 11L49 14L52 15L47 18L25 22L-12 23L-43 20L-48 17Z" fill="url(#fuselageSide)" stroke="#111D2B" stroke-width=".65"/>
+<path d="M-47 10L-21 4L7 4L31 8L49 13L52 15L27 16L7 17L-22 16L-47 15Z" fill="url(#fuselageTop)" stroke="#A9B9CA" stroke-opacity=".65" stroke-width=".65"/>
+<path d="M-45 13L-19 9L12 10L29 12L48 14L27 16L3 15L-23 14Z" fill="#8292A8" fill-opacity=".16"/>
+<path d="M-41 16L-23 13L-10 14L-16 19L-37 20Z" fill="#142132" stroke="#71849B" stroke-opacity=".45" stroke-width=".45"/>
+<path d="M-39 17L-25 15L-19 16L-23 18L-37 19Z" fill="#0A1523"/>
+<path d="M-19 20L1 20L15 18L7 22L-16 23Z" fill="#A5B4FC" fill-opacity=".12"/>
+<!-- Near swept wing, leading edge, thickness and control surfaces. -->
+<path d="M-16 13L-36 31L-25 32L8 22L28 16L8 13Z" fill="url(#wingSurface)" stroke="#AABACD" stroke-opacity=".55" stroke-width=".65"/>
+<path d="M-36 31L-25 32L8 22L28 16L27 19L8 25L-25 35L-34 34Z" fill="url(#wingEdge)" stroke="#0C1928" stroke-width=".45"/>
+<path d="M-31 30L-20 30L3 23M-15 28L-6 25M-1 24L7 21" fill="none" stroke="#C7D2FE" stroke-opacity=".35" stroke-width=".55"/>
+<path d="M-34 31L-23 31L-3 25" fill="none" stroke="#5EEAD4" stroke-opacity=".23" stroke-width=".55"/>
+<path d="M-31 27L-18 17L-6 16L-19 27Z" fill="#A5B4FC" fill-opacity=".1"/>
+<!-- Canopy frame, glass reflections and cockpit sill. -->
+<path d="M-10 7L-4 3L8 2L18 4L26 8L29 10L16 12L-2 12L-10 10Z" fill="#172437" stroke="#A7B6C9" stroke-opacity=".8" stroke-width=".7"/>
+<path d="M-8 7L-3 4L7 3L16 5L24 8L26 9L14 10L-2 10Z" fill="url(#canopy)"/>
+<path d="M-3 4L7 3L13 4L8 5L-2 6Z" fill="#F1FAFF" fill-opacity=".4"/>
+<path d="M5 4L10 10M-8 11L16 12L25 10" fill="none" stroke="#C6D5E1" stroke-opacity=".55" stroke-width=".55"/>
+<!-- Fine seams, service hatches and leading-edge highlights. -->
+<path d="M-45 11L-30 9L-20 9M-14 15L-5 14L5 15M21 14L34 13L46 14M-15 20L-5 21L4 20M-37 8L-31 7" fill="none" stroke="#D1DFEA" stroke-opacity=".35" stroke-width=".55"/>
+<path d="M-30 9L-27 12M-12 13L-10 16M3 14L5 17M30 11L31 14" stroke="#121D2C" stroke-opacity=".7" stroke-width=".55"/>
+<path d="M-42 10L-21 5L7 5M31 9L48 13" fill="none" stroke="#DCEAF5" stroke-opacity=".45" stroke-width=".55"/>
+<path d="M-39 18L-34 18M-31 19L-27 18M13 18L18 17" stroke="#5EEAD4" stroke-opacity=".32" stroke-width=".55"/>
 </g></g>
 <text x="79" y="360" font-size="12" fill="#C7D2FE">Less</text><rect x="112" y="350" width="11" height="11" rx="2" fill="#3B4B5C"/><rect x="128" y="350" width="11" height="11" rx="2" fill="#0e4429"/><rect x="144" y="350" width="11" height="11" rx="2" fill="#006d32"/><rect x="160" y="350" width="11" height="11" rx="2" fill="#26a641"/><rect x="176" y="350" width="11" height="11" rx="2" fill="#39d353"/><text x="194" y="360" font-size="12" fill="#C7D2FE">More</text>
 <text x="920" y="360" font-size="11" fill="#C7D2FE" text-anchor="end">Decorative animation &#183; updated {today.isoformat()} UTC</text>
