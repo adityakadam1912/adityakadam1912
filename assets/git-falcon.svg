@@ -1,0 +1,547 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="title desc">
+<title id="title">Git Falcon</title><desc id="desc">A decorative animated view of the rolling GitHub contribution calendar through 2026-12-30 UTC.</desc>
+<defs>
+<pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".09"/></pattern>
+<radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
+<radialGradient id="teal"><stop stop-color="#168579" stop-opacity=".43"/><stop offset="1" stop-color="#168579" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9B5C8"/><stop offset=".34" stop-color="#46546A"/><stop offset=".65" stop-color="#212B3D"/><stop offset="1" stop-color="#93A4BA"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#8D9CB2"/><stop offset=".5" stop-color="#313D50"/><stop offset="1" stop-color="#111B2A"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A5B4FC"/><stop offset=".4" stop-color="#36455C"/><stop offset="1" stop-color="#0A1420"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+<clipPath id="rounded"><rect width="1000" height="385" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#rounded)" font-family="Arial,sans-serif">
+<rect width="1000" height="385" fill="#10131E"/><ellipse cx="920" cy="20" rx="550" ry="420" fill="url(#indigo)"/><ellipse cx="40" cy="375" rx="520" ry="360" fill="url(#teal)"/><rect width="1000" height="385" fill="url(#mesh)"/>
+<text x="500" y="50" font-size="30" font-weight="700" fill="#F1F5F9" text-anchor="middle">Git Falcon</text><path d="M465 64H535" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<text x="500" y="93" fill="#C7D2FE" font-size="14" text-anchor="middle">A year of contributions &#183; 2025-12-31 to 2026-12-30</text>
+<!-- Every animation shares the same repeat period. -->
+<rect x="79" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="79" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="79" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="79" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="95" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="111" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="143" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="159" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="175" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="191" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="207" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="223" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="239" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="255" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="271" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="287" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="303" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="319" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="335" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="351" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="367" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="383" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="399" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="415" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="431" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="447" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="463" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="479" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="495" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="511" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="527" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="543" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="559" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="575" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="591" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="607" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="623" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="639" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="655" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="671" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="687" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="703" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="719" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="735" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="751" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="767" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="783" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="799" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="815" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="831" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="847" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="863" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="879" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="278" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="294" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="895" y="310" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="911" y="214" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="911" y="230" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="911" y="246" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="911" y="262" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>
+<rect x="127" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-01-19: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.0710539;0.0758226;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.0596090;0.0603243;0.0701001;0.0710539;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M123.00,162 L133,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.0596090;0.0710539;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(133 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.0710539;0.0724845;0.0805913;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.0710539;0.0805913;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="655" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-09-11: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.0872675;0.0920362;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.0758226;0.0765379;0.0863138;0.0872675;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M139.56,162 L661,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.0758226;0.0872675;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(661 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.0872675;0.0886981;0.0968050;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.0872675;0.0968050;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="687" y="262" width="12" height="12" rx="2" fill="#0e4429"><title>2026-09-23: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1034812;0.1082499;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.0920362;0.0927515;0.1025274;0.1034812;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M156.12,162 L693,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.0920362;0.1034812;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(693 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1034812;0.1049118;0.1130186;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1034812;0.1130186;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="703" y="214" width="12" height="12" rx="2" fill="#0e4429"><title>2026-09-27: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1196948;0.1244635;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1082499;0.1089652;0.1187411;0.1196948;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M172.68,162 L709,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1082499;0.1196948;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(709 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1196948;0.1211254;0.1292322;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1196948;0.1292322;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-05: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1359084;0.1406772;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1244635;0.1251788;0.1349547;0.1359084;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M189.24,162 L725,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1244635;0.1359084;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1359084;0.1373391;0.1454459;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1359084;0.1454459;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="246" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-06: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1521221;0.1568908;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1406772;0.1413925;0.1511683;0.1521221;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M205.80,162 L725,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1406772;0.1521221;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1521221;0.1535527;0.1616595;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1521221;0.1616595;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="278" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-08: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1683357;0.1731044;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1568908;0.1576061;0.1673820;0.1683357;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M222.36,162 L725,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1568908;0.1683357;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1683357;0.1697663;0.1778732;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1683357;0.1778732;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-09: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.1845494;0.1893181;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1731044;0.1738197;0.1835956;0.1845494;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M238.92,162 L725,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1731044;0.1845494;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.1845494;0.1859800;0.1940868;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.1845494;0.1940868;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-12: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2007630;0.2055317;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.1893181;0.1900334;0.1998093;0.2007630;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M255.48,162 L741,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.1893181;0.2007630;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2007630;0.2021936;0.2103004;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2007630;0.2103004;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="246" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-13: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2169766;0.2217454;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2055317;0.2062470;0.2160229;0.2169766;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M272.04,162 L741,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2055317;0.2169766;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2169766;0.2184072;0.2265141;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2169766;0.2265141;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="278" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-15: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2331903;0.2379590;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2217454;0.2224607;0.2322365;0.2331903;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M288.60,162 L741,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2217454;0.2331903;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2331903;0.2346209;0.2427277;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2331903;0.2427277;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-16: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2494039;0.2541726;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2379590;0.2386743;0.2484502;0.2494039;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M305.16,162 L741,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2379590;0.2494039;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2494039;0.2508345;0.2589413;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2494039;0.2589413;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="310" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-17: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2656175;0.2703863;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2541726;0.2548879;0.2646638;0.2656175;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M321.72,162 L741,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2541726;0.2656175;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2656175;0.2670482;0.2751550;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2656175;0.2751550;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-19: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2818312;0.2865999;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2703863;0.2711016;0.2808774;0.2818312;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M338.28,162 L757,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2703863;0.2818312;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2818312;0.2832618;0.2913686;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2818312;0.2913686;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="246" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-20: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.2980448;0.3028135;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.2865999;0.2873152;0.2970911;0.2980448;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M354.84,162 L757,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.2865999;0.2980448;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.2980448;0.2994754;0.3075823;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.2980448;0.3075823;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="262" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-21: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3142585;0.3190272;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3028135;0.3035289;0.3133047;0.3142585;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M371.40,162 L757,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3028135;0.3142585;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3142585;0.3156891;0.3237959;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3142585;0.3237959;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="278" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-22: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3304721;0.3352408;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3190272;0.3197425;0.3295184;0.3304721;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M387.96,162 L757,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3190272;0.3304721;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3304721;0.3319027;0.3400095;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3304721;0.3400095;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-23: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3466857;0.3514545;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3352408;0.3359561;0.3457320;0.3466857;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M404.52,162 L757,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3352408;0.3466857;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3466857;0.3481164;0.3562232;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3466857;0.3562232;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="767" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-26: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3628994;0.3676681;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3514545;0.3521698;0.3619456;0.3628994;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M421.08,162 L773,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3514545;0.3628994;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(773 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3628994;0.3643300;0.3724368;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3628994;0.3724368;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="767" y="246" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-27: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3791130;0.3838817;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3676681;0.3683834;0.3781593;0.3791130;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M437.64,162 L773,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3676681;0.3791130;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(773 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3791130;0.3805436;0.3886505;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3791130;0.3886505;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="767" y="262" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-28: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.3953267;0.4000954;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.3838817;0.3845970;0.3943729;0.3953267;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M454.20,162 L773,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.3838817;0.3953267;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(773 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.3953267;0.3967573;0.4048641;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.3953267;0.4048641;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="767" y="278" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-29: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4115403;0.4163090;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4000954;0.4008107;0.4105866;0.4115403;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M470.76,162 L773,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4000954;0.4115403;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(773 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4115403;0.4129709;0.4210777;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4115403;0.4210777;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="767" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-10-30: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4277539;0.4325227;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4163090;0.4170243;0.4268002;0.4277539;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M487.32,162 L773,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4163090;0.4277539;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(773 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4277539;0.4291845;0.4372914;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4277539;0.4372914;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="783" y="214" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-01: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4439676;0.4487363;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4325227;0.4332380;0.4430138;0.4439676;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M503.88,162 L789,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4325227;0.4439676;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(789 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4439676;0.4453982;0.4535050;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4439676;0.4535050;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="783" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-02: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4601812;0.4649499;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4487363;0.4494516;0.4592275;0.4601812;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M520.44,162 L789,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4487363;0.4601812;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(789 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4601812;0.4616118;0.4697186;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4601812;0.4697186;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="783" y="246" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-03: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4763948;0.4811636;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4649499;0.4656652;0.4754411;0.4763948;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M537.00,162 L789,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4649499;0.4763948;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(789 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4763948;0.4778255;0.4859323;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4763948;0.4859323;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="783" y="262" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-04: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.4926085;0.4973772;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4811636;0.4818789;0.4916547;0.4926085;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M553.55,162 L789,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4811636;0.4926085;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(789 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.4926085;0.4940391;0.5021459;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.4926085;0.5021459;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="783" y="294" width="12" height="12" rx="2" fill="#0e4429"><title>2026-11-06: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5088221;0.5135908;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.4973772;0.4980925;0.5078684;0.5088221;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M570.11,162 L789,300" keyPoints="0;0;1;1" keyTimes="0.0000000;0.4973772;0.5088221;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(789 300)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5088221;0.5102527;0.5183596;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5088221;0.5183596;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="863" y="214" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-06: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5250358;0.5298045;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5135908;0.5143062;0.5240820;0.5250358;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M586.67,162 L869,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5135908;0.5250358;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(869 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5250358;0.5264664;0.5345732;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5250358;0.5345732;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="879" y="310" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-19: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5412494;0.5460181;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5298045;0.5305198;0.5402957;0.5412494;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M603.23,162 L885,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5298045;0.5412494;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(885 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5412494;0.5426800;0.5507868;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5412494;0.5507868;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="895" y="214" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-20: 3 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5574630;0.5622318;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5460181;0.5467334;0.5565093;0.5574630;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M619.79,162 L901,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5460181;0.5574630;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(901 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5574630;0.5588937;0.5670005;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5574630;0.5670005;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="895" y="278" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-24: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5736767;0.5784454;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5622318;0.5629471;0.5727229;0.5736767;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M636.35,162 L901,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5622318;0.5736767;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(901 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5736767;0.5751073;0.5832141;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5736767;0.5832141;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="895" y="310" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-26: 2 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.5898903;0.5946590;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5784454;0.5791607;0.5889366;0.5898903;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M652.91,162 L901,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5784454;0.5898903;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(901 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.5898903;0.5913209;0.5994278;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.5898903;0.5994278;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="911" y="214" width="12" height="12" rx="2" fill="#0e4429"><title>2026-12-27: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6061040;0.6108727;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.5946590;0.5953743;0.6051502;0.6061040;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M669.47,162 L917,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.5946590;0.6061040;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(917 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6061040;0.6075346;0.6156414;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6061040;0.6156414;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="703" y="310" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-03: 4 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6223176;0.6270863;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6108727;0.6115880;0.6213639;0.6223176;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M686.03,162 L709,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6108727;0.6223176;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(709 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6223176;0.6237482;0.6318550;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6223176;0.6318550;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="214" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-04: 6 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6385312;0.6433000;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6270863;0.6278016;0.6375775;0.6385312;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M702.59,162 L725,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6270863;0.6385312;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6385312;0.6399619;0.6480687;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6385312;0.6480687;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="262" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-07: 5 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6547449;0.6595136;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6433000;0.6440153;0.6537911;0.6547449;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M719.15,162 L725,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6433000;0.6547449;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6547449;0.6561755;0.6642823;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6547449;0.6642823;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="719" y="310" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-10: 5 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6709585;0.6757272;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6595136;0.6602289;0.6700048;0.6709585;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M735.71,162 L725,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6595136;0.6709585;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(725 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6709585;0.6723891;0.6804959;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6709585;0.6804959;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="262" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-14: 6 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.6871722;0.6919409;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6757272;0.6764425;0.6862184;0.6871722;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M752.27,162 L741,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6757272;0.6871722;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.6871722;0.6886028;0.6967096;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.6871722;0.6967096;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="214" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-18: 6 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7033858;0.7081545;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.6919409;0.6926562;0.7024320;0.7033858;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M768.83,162 L757,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.6919409;0.7033858;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7033858;0.7048164;0.7129232;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7033858;0.7129232;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="751" y="310" width="12" height="12" rx="2" fill="#006d32"><title>2026-10-24: 4 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7195994;0.7243681;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7081545;0.7088698;0.7186457;0.7195994;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M785.39,162 L757,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7081545;0.7195994;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(757 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7195994;0.7210300;0.7291369;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7195994;0.7291369;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="879" y="246" width="12" height="12" rx="2" fill="#006d32"><title>2026-12-15: 6 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7358131;0.7405818;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7243681;0.7250835;0.7348593;0.7358131;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M801.95,162 L885,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7243681;0.7358131;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(885 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7358131;0.7372437;0.7453505;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7358131;0.7453505;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="879" y="278" width="12" height="12" rx="2" fill="#006d32"><title>2026-12-17: 4 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7520267;0.7567954;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7405818;0.7412971;0.7510730;0.7520267;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M818.51,162 L885,284" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7405818;0.7520267;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(885 284)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7520267;0.7534573;0.7615641;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7520267;0.7615641;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="735" y="214" width="12" height="12" rx="2" fill="#26a641"><title>2026-10-11: 8 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7682403;0.7730091;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7567954;0.7575107;0.7672866;0.7682403;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M835.07,162 L741,220" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7567954;0.7682403;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(741 220)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7682403;0.7696710;0.7777778;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7682403;0.7777778;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="879" y="262" width="12" height="12" rx="2" fill="#26a641"><title>2026-12-16: 7 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.7844540;0.7892227;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7730091;0.7737244;0.7835002;0.7844540;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M851.63,162 L885,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7730091;0.7844540;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(885 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.7844540;0.7858846;0.7939914;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.7844540;0.7939914;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="911" y="262" width="12" height="12" rx="2" fill="#26a641"><title>2026-12-30: 8 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.8006676;0.8054363;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.7892227;0.7899380;0.7997139;0.8006676;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M868.19,162 L917,268" keyPoints="0;0;1;1" keyTimes="0.0000000;0.7892227;0.8006676;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(917 268)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.8006676;0.8020982;0.8102051;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.8006676;0.8102051;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="575" y="310" width="12" height="12" rx="2" fill="#39d353"><title>2026-08-08: 14 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.8168813;0.8216500;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.8054363;0.8061516;0.8159275;0.8168813;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M884.75,162 L581,316" keyPoints="0;0;1;1" keyTimes="0.0000000;0.8054363;0.8168813;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(581 316)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.8168813;0.8183119;0.8264187;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.8168813;0.8264187;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<rect x="911" y="246" width="12" height="12" rx="2" fill="#39d353"><title>2026-12-29: 12 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.8330949;0.8378636;0.8688603;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.8216500;0.8223653;0.8321412;0.8330949;1.0000000" dur="41.94s" repeatCount="indefinite"/><animateMotion path="M901.31,162 L917,252" keyPoints="0;0;1;1" keyTimes="0.0000000;0.8216500;0.8330949;1.0000000" calcMode="linear" dur="41.94s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+<g transform="translate(917 252)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.8330949;0.8345255;0.8426323;1.0000000" dur="41.94s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.8330949;0.8426323;1.0000000" dur="41.94s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="-85 154;95 154;885 154;885 154;-85 154" keyTimes="0;0.0596090;0.8330949;0.9046257;1.0000000" dur="41.94s" repeatCount="indefinite" calcMode="linear"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0;0;180;180;360" keyTimes="0;0.8855508;0.9046257;0.9964235;1" dur="41.94s" repeatCount="indefinite"/>
+<g transform="scale(.8)">
+<animateTransform attributeName="transform" type="rotate" values="-3;3;-3;3;-3" dur="8s" repeatCount="indefinite" additive="sum"/>
+<!-- Layered three-quarter stealth aircraft, nose pointing right. -->
+<path d="M-38 15L-60 27L-38 22L-18 19L4 20L-10 27L-4 29L25 18L43 12L48 8L42 6L21 7L-5 1L-18 -5L-31 -8L-28 0L-43 3L-50 -1L-57 0L-48 10Z" fill="#080F1C" opacity=".45" transform="translate(1 5)"/>
+<path d="M-15 6L-32 -11L-41 -12L-31 7L-52 15L-59 23L-33 19L-5 14Z" fill="url(#wing)" stroke="#75859B" stroke-opacity=".5" stroke-width=".8"/>
+<path d="M-9 12L-31 30L-18 30L16 18L27 13Z" fill="url(#wing)" stroke="#8798AF" stroke-opacity=".45" stroke-width=".8"/>
+<path d="M-42 8L-55 2L-61 3L-52 13L-60 20L-44 16L-27 15Z" fill="#364356" stroke="#718198" stroke-width=".7"/>
+<path d="M-43 9L-49 -4L-43 -3L-33 9Z" fill="#59677D" stroke="#9BA9BB" stroke-opacity=".45" stroke-width=".7"/>
+<path d="M-49 11L-54 8L-54 18L-46 16Z" fill="#5EEAD4" fill-opacity=".55"/><path d="M-57 12L-64 14L-57 16" fill="none" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="1.3"/>
+<path d="M-44 7L-9 3L21 4L43 8L50 11L43 14L19 18L-14 18L-44 16Z" fill="url(#metal)" stroke="#9EAFC2" stroke-opacity=".65" stroke-width=".8"/>
+<path d="M-8 6L10 4L22 6L29 9L16 11L-2 10Z" fill="url(#glass)" stroke="#B9C9DC" stroke-opacity=".65" stroke-width=".7"/>
+<path d="M4 5L11 10M-38 11L-6 10M24 14L42 11" fill="none" stroke="#C7D2FE" stroke-opacity=".5" stroke-width=".8"/>
+<path d="M-31 16L-15 17L-23 24L-31 26Z" fill="#252F44" stroke="#A5B4FC" stroke-opacity=".6" stroke-width=".7"/>
+<path d="M-17 3L-25 -6L-20 -6L-8 4Z" fill="#55627B" stroke="#A5B4FC" stroke-opacity=".5" stroke-width=".7"/>
+</g></g></g>
+<text x="79" y="360" font-size="12" fill="#C7D2FE">Less</text><rect x="112" y="350" width="11" height="11" rx="2" fill="#26303C"/><rect x="128" y="350" width="11" height="11" rx="2" fill="#0e4429"/><rect x="144" y="350" width="11" height="11" rx="2" fill="#006d32"/><rect x="160" y="350" width="11" height="11" rx="2" fill="#26a641"/><rect x="176" y="350" width="11" height="11" rx="2" fill="#39d353"/><text x="194" y="360" font-size="12" fill="#C7D2FE">More</text>
+<text x="920" y="360" font-size="11" fill="#C7D2FE" text-anchor="end">Decorative animation &#183; updated 2026-12-30 UTC</text>
+</g></svg>

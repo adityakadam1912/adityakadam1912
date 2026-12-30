@@ -37,8 +37,14 @@
 
 <br/>
 
-🐍 Contribution Snake
-<div align="center"> <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/> </div> <br/>
+<!-- ================= GIT FALCON ================= -->
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/git-falcon.svg?v=dbe55579cab2cbc7" width="100%" alt="Git Falcon: an animated annual GitHub contribution calendar"/>
+</div>
+
+<br/>
+
 🤝 Connect With Me
 <div align="center">
 
