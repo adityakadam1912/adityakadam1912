@@ -40,7 +40,7 @@
 <!-- ================= GIT FALCON ================= -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/git-falcon.svg?v=a6957cea1b7fe6c9" width="100%" alt="Git Falcon: an animated annual GitHub contribution calendar"/>
+  <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/main/assets/git-falcon.svg?v=d40592f0df322e91" width="100%" alt="Git Falcon: an animated annual GitHub contribution calendar"/>
 </div>
 
 <br/>
