@@ -2,6 +2,7 @@
 """Build the Git Falcon animation from GitHub's real contribution calendar."""
 import datetime as dt
 import hashlib
+import math
 import os
 from pathlib import Path
 import re
@@ -59,15 +60,23 @@ def render(days, today):
         blocks.append((day, count, level, 79 + col*16, 214 + row*16))
     # GitHub's fourth quartile is the brightest green; level 1 is the darkest.
     targets = sorted((b for b in blocks if b[2]), key=lambda b: (b[2], b[0]))
-    interval, entry, travel, pause, restore, returning = 0.68, 2.5, 0.48, 1.5, 1.5, 4.0
-    active_end = entry + max(0, len(targets)-1)*interval + travel
-    # Keep the flight graceful even if the calendar has few or no active days.
-    sweep_end = max(entry + 8.0, active_end)
-    restore_start = sweep_end + pause
-    restore_end = restore_start + restore
-    total = restore_end + returning
+    interval, travel, pass_duration = 0.68, 0.48, 24.0
+    # A fixed-speed, left-to-right pass. A new pass starts only after the jet
+    # has moved completely beyond the clip; no calendar reset occurs here.
+    launches = []
+    next_launch = 1.8
+    for _ in targets:
+        phase = next_launch % pass_duration
+        if phase > 20.8:
+            next_launch = (math.floor(next_launch / pass_duration) + 1) * pass_duration + 1.8
+        launches.append(next_launch)
+        next_launch += interval
+    last_impact = launches[-1] + travel if launches else 0.0
+    total = max(pass_duration, math.ceil((last_impact + 2.0) / pass_duration) * pass_duration)
+    restore_end = total - .1
+    restore_start = max(last_impact + .25, total - 1.5)
     def jet_x(t):
-        return 95 + 790 * max(0, min(1, (t-entry)/(sweep_end-entry)))
+        return -85 + 1170 * ((t % pass_duration) / pass_duration)
     def frac(t):
         return f'{t/total:.7f}'
     out=[f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="title desc">
@@ -88,9 +97,9 @@ def render(days, today):
 <text x="500" y="93" fill="#C7D2FE" font-size="14" text-anchor="middle">A year of contributions &#183; {first.isoformat()} to {today.isoformat()}</text>
 <!-- Every animation shares the same repeat period. -->''']
     for idx, (day,count,level,x,y) in enumerate(blocks):
-        out.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="#26303C" fill-opacity=".82"/>')
+        out.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>')
     for n, (day,count,level,x,y) in enumerate(targets):
-        fired=entry+n*interval; impact=fired+travel
+        fired=launches[n]; impact=fired+travel
         fade_end=impact+0.20
         keys=';'.join([frac(0),frac(impact),frac(fade_end),frac(restore_start),frac(restore_end),frac(total)])
         out.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{COLORS[level]}"><title>{day.isoformat()}: {count} contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="{keys}" dur="{total:.2f}s" repeatCount="indefinite"/></rect>')
@@ -99,15 +108,12 @@ def render(days, today):
         motion_keys=';'.join(map(frac, (0, fired, impact, total)))
         impact_keys=';'.join(map(frac, (0, impact, impact+.06, impact+.40, total)))
         ring_keys=';'.join(map(frac, (0, impact, impact+.40, total)))
-        out.append(f'''<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="{shot_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><animateMotion path="M{sx:.2f},{sy} L{tx},{ty}" keyPoints="0;0;1;1" keyTimes="{motion_keys}" calcMode="linear" dur="{total:.2f}s" repeatCount="indefinite" rotate="auto"/><path d="M-11 0H-3" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
+        out.append(f'''<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="{shot_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><animateMotion path="M{sx:.2f},{sy} L{tx},{ty}" keyPoints="0;0;1;1" keyTimes="{motion_keys}" calcMode="linear" dur="{total:.2f}s" repeatCount="indefinite" rotate="auto"/><path d="M-17 0H-3" stroke="#5EEAD4" stroke-opacity=".55" stroke-width="2"/><path d="M-3 -2L4 0L-3 2Z" fill="#CFFCF6" stroke="#5EEAD4" stroke-width=".6"/></g>
 <g transform="translate({tx} {ty})" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="{impact_keys}" dur="{total:.2f}s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="{ring_keys}" dur="{total:.2f}s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>''')
-    # One continuous trajectory, returning off-screen while the calendar restores.
-    k1=frac(entry); k2=frac(sweep_end); k3=frac(restore_end); k4=frac(total)
+    # The instantaneous reset is entirely outside the rounded clip boundary.
     out.append(f'''<g>
-<animateTransform attributeName="transform" type="translate" values="-85 154;95 154;885 154;885 154;-85 154" keyTimes="0;{k1};{k2};{k3};{k4}" dur="{total:.2f}s" repeatCount="indefinite" calcMode="linear"/>
-<g><animateTransform attributeName="transform" type="rotate" values="0;0;180;180;360" keyTimes="0;{frac(restore_end-.8)};{frac(restore_end)};{frac(total-.15)};1" dur="{total:.2f}s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="-85 154;1085 154" dur="{pass_duration:.2f}s" repeatCount="indefinite" calcMode="linear"/>
 <g transform="scale(.8)">
-<animateTransform attributeName="transform" type="rotate" values="-3;3;-3;3;-3" dur="8s" repeatCount="indefinite" additive="sum"/>
 <!-- Layered three-quarter stealth aircraft, nose pointing right. -->
 <path d="M-38 15L-60 27L-38 22L-18 19L4 20L-10 27L-4 29L25 18L43 12L48 8L42 6L21 7L-5 1L-18 -5L-31 -8L-28 0L-43 3L-50 -1L-57 0L-48 10Z" fill="#080F1C" opacity=".45" transform="translate(1 5)"/>
 <path d="M-15 6L-32 -11L-41 -12L-31 7L-52 15L-59 23L-33 19L-5 14Z" fill="url(#wing)" stroke="#75859B" stroke-opacity=".5" stroke-width=".8"/>
@@ -115,13 +121,14 @@ def render(days, today):
 <path d="M-42 8L-55 2L-61 3L-52 13L-60 20L-44 16L-27 15Z" fill="#364356" stroke="#718198" stroke-width=".7"/>
 <path d="M-43 9L-49 -4L-43 -3L-33 9Z" fill="#59677D" stroke="#9BA9BB" stroke-opacity=".45" stroke-width=".7"/>
 <path d="M-49 11L-54 8L-54 18L-46 16Z" fill="#5EEAD4" fill-opacity=".55"/><path d="M-57 12L-64 14L-57 16" fill="none" stroke="#5EEAD4" stroke-opacity=".5" stroke-width="1.3"/>
+<path d="M-60 11L-78 10M-61 15L-84 15M-58 18L-73 20" stroke="#5EEAD4" stroke-opacity=".3" stroke-width="1" stroke-linecap="round"/>
 <path d="M-44 7L-9 3L21 4L43 8L50 11L43 14L19 18L-14 18L-44 16Z" fill="url(#metal)" stroke="#9EAFC2" stroke-opacity=".65" stroke-width=".8"/>
 <path d="M-8 6L10 4L22 6L29 9L16 11L-2 10Z" fill="url(#glass)" stroke="#B9C9DC" stroke-opacity=".65" stroke-width=".7"/>
 <path d="M4 5L11 10M-38 11L-6 10M24 14L42 11" fill="none" stroke="#C7D2FE" stroke-opacity=".5" stroke-width=".8"/>
 <path d="M-31 16L-15 17L-23 24L-31 26Z" fill="#252F44" stroke="#A5B4FC" stroke-opacity=".6" stroke-width=".7"/>
 <path d="M-17 3L-25 -6L-20 -6L-8 4Z" fill="#55627B" stroke="#A5B4FC" stroke-opacity=".5" stroke-width=".7"/>
-</g></g></g>
-<text x="79" y="360" font-size="12" fill="#C7D2FE">Less</text><rect x="112" y="350" width="11" height="11" rx="2" fill="#26303C"/><rect x="128" y="350" width="11" height="11" rx="2" fill="#0e4429"/><rect x="144" y="350" width="11" height="11" rx="2" fill="#006d32"/><rect x="160" y="350" width="11" height="11" rx="2" fill="#26a641"/><rect x="176" y="350" width="11" height="11" rx="2" fill="#39d353"/><text x="194" y="360" font-size="12" fill="#C7D2FE">More</text>
+</g></g>
+<text x="79" y="360" font-size="12" fill="#C7D2FE">Less</text><rect x="112" y="350" width="11" height="11" rx="2" fill="#3B4B5C"/><rect x="128" y="350" width="11" height="11" rx="2" fill="#0e4429"/><rect x="144" y="350" width="11" height="11" rx="2" fill="#006d32"/><rect x="160" y="350" width="11" height="11" rx="2" fill="#26a641"/><rect x="176" y="350" width="11" height="11" rx="2" fill="#39d353"/><text x="194" y="360" font-size="12" fill="#C7D2FE">More</text>
 <text x="920" y="360" font-size="11" fill="#C7D2FE" text-anchor="end">Decorative animation &#183; updated {today.isoformat()} UTC</text>
 </g></svg>''')
     return '\n'.join(out)+'\n'
