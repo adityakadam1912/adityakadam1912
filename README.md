@@ -31,8 +31,12 @@
 
 <br/>
 
-🚀 Featured Projects
-<div align="center"> <!-- Add your repo badges here, same format as below --> <a href="https://github.com/adityakadam1912/your-repo-name"> <img src="https://img.shields.io/badge/your--repo--name-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/> </a> <img src="https://img.shields.io/github/stars/adityakadam1912/your-repo-name?style=for-the-badge&color=6a11cb"/> </div> <br/>
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<div align="center"><img src="./assets/projects-heading.svg" width="100%" align="top" alt="Featured Projects"/><br/><a href="https://github.com/adityakadam1912/FinRecover_AI"><img src="./assets/project-finrecover.svg" width="50%" align="top" alt="FinRecover AI: financial investigation using graph analytics and machine learning. Private repository."/></a><a href="https://github.com/adityakadam1912/EcoTrail"><img src="./assets/project-ecotrail.svg" width="50%" align="top" alt="EcoTrail: sustainable and accessible travel recommendations."/></a></div>
+
+<br/>
+
 🐍 Contribution Snake
 <div align="center"> <img src="https://raw.githubusercontent.com/adityakadam1912/adityakadam1912/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/> </div> <br/>
 🤝 Connect With Me

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="205" viewBox="0 70 500 205">
+  <defs>
+    <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/></pattern>
+    <radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="teal"><stop stop-color="#168579" stop-opacity=".43"/><stop offset="1" stop-color="#168579" stop-opacity="0"/></radialGradient>
+    <clipPath id="rounded"><rect width="1000" height="275" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)" font-family="Arial,sans-serif">
+    <rect width="1000" height="275" fill="#10131E"/>
+    <ellipse cx="920" cy="20" rx="550" ry="340" fill="url(#indigo)"/>
+    <ellipse cx="40" cy="265" rx="520" ry="300" fill="url(#teal)"/>
+    <rect width="1000" height="275" fill="url(#mesh)"/>
+    <rect x="24" y="70" width="464" height="178" rx="12" fill="#10131E" fill-opacity=".8" stroke="#A5B4FC" stroke-opacity=".28"/>
+    <text x="48" y="111" font-size="23" font-weight="700" fill="#F1F5F9">FinRecover_AI</text><text x="462" y="110" text-anchor="end" fill="#C7D2FE" font-size="12">PRIVATE</text>
+    <text x="48" y="145" font-size="16" fill="#D8DFED">Financial investigation workspace using</text>
+    <text x="48" y="168" font-size="16" fill="#D8DFED">graph analytics and machine learning.</text>
+    <text x="48" y="199" font-size="14" fill="#C7D2FE">Python  &#183;  FastAPI  &#183;  React</text>
+    <text x="48" y="228" font-size="14" font-weight="600" fill="#5EEAD4">View Repository &#8599;</text>
+  </g>
+</svg>
