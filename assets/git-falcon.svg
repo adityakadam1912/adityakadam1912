@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="title desc">
-<title id="title">Git Falcon</title><desc id="desc">A decorative animated view of the rolling GitHub contribution calendar through 2026-12-30 UTC.</desc>
+<title id="title">Git Falcon</title><desc id="desc">A decorative animated view of the rolling GitHub contribution calendar through 2026-12-31 UTC.</desc>
 <defs>
 <pattern id="mesh" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".09"/></pattern>
 <radialGradient id="indigo"><stop stop-color="#5546B5" stop-opacity=".65"/><stop offset="1" stop-color="#5546B5" stop-opacity="0"/></radialGradient>
@@ -20,9 +20,8 @@
 <g clip-path="url(#rounded)" font-family="Arial,sans-serif">
 <rect width="1000" height="385" fill="#10131E"/><ellipse cx="920" cy="20" rx="550" ry="420" fill="url(#indigo)"/><ellipse cx="40" cy="375" rx="520" ry="360" fill="url(#teal)"/><rect width="1000" height="385" fill="url(#mesh)"/>
 <text x="500" y="50" font-size="30" font-weight="700" fill="#F1F5F9" text-anchor="middle">Git Falcon</text><path d="M465 64H535" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-<text x="500" y="93" fill="#C7D2FE" font-size="14" text-anchor="middle">A year of contributions &#183; 2025-12-31 to 2026-12-30</text>
+<text x="500" y="93" fill="#C7D2FE" font-size="14" text-anchor="middle">A year of contributions &#183; 2026-01-01 to 2026-12-31</text>
 <!-- Every animation shares the same repeat period. -->
-<rect x="79" y="262" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="79" y="278" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="79" y="294" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="79" y="310" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
@@ -387,6 +386,7 @@
 <rect x="911" y="230" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="911" y="246" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="911" y="262" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
+<rect x="911" y="278" width="12" height="12" rx="2" fill="#3B4B5C" stroke="#A8B8C8" stroke-opacity=".16" stroke-width=".5"/>
 <rect x="127" y="230" width="12" height="12" rx="2" fill="#0e4429"><title>2026-01-19: 1 contributions</title><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0.0000000;0.0475000;0.0516667;0.9687500;0.9979167;1.0000000" dur="48.00s" repeatCount="indefinite"/></rect>
 <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000000;0.0375000;0.0381250;0.0466667;0.0475000;1.0000000" dur="48.00s" repeatCount="indefinite"/><animateMotion path="M36.75,162 L133,236" keyPoints="0;0;1;1" keyTimes="0.0000000;0.0375000;0.0475000;1.0000000" calcMode="linear" dur="48.00s" repeatCount="indefinite" rotate="auto"/><path d="M-16 0H-5" stroke="#5EEAD4" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round"/><path d="M-5 -1.7L2 -1.7L5 0L2 1.7L-5 1.7Z" fill="#9AAABD" stroke="#D9E8EE" stroke-width=".45"/><path d="M-5 -1L-8 0L-5 1Z" fill="#8FF9E9"/></g>
 <g transform="translate(133 236)" opacity="0"><animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0.0000000;0.0475000;0.0487500;0.0558333;1.0000000" dur="48.00s" repeatCount="indefinite"/><circle r="3" fill="#E8FFFB"/><circle r="4" fill="none" stroke="#5EEAD4" stroke-width="1"><animate attributeName="r" values="3;3;10;10" keyTimes="0.0000000;0.0475000;0.0558333;1.0000000" dur="48.00s" repeatCount="indefinite"/></circle><path d="M-5 -5l-3 -3M5 -5l3 -3M-6 5l-3 3M5 5l3 3" stroke="#A5B4FC" stroke-width="1"/></g>
@@ -577,5 +577,5 @@
 <path d="M-39 18L-34 18M-31 19L-27 18M13 18L18 17" stroke="#5EEAD4" stroke-opacity=".32" stroke-width=".55"/>
 </g></g>
 <text x="79" y="360" font-size="12" fill="#C7D2FE">Less</text><rect x="112" y="350" width="11" height="11" rx="2" fill="#3B4B5C"/><rect x="128" y="350" width="11" height="11" rx="2" fill="#0e4429"/><rect x="144" y="350" width="11" height="11" rx="2" fill="#006d32"/><rect x="160" y="350" width="11" height="11" rx="2" fill="#26a641"/><rect x="176" y="350" width="11" height="11" rx="2" fill="#39d353"/><text x="194" y="360" font-size="12" fill="#C7D2FE">More</text>
-<text x="920" y="360" font-size="11" fill="#C7D2FE" text-anchor="end">Decorative animation &#183; updated 2026-12-30 UTC</text>
+<text x="920" y="360" font-size="11" fill="#C7D2FE" text-anchor="end">Decorative animation &#183; updated 2026-12-31 UTC</text>
 </g></svg>
